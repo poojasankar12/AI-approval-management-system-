@@ -3271,7 +3271,7 @@ def admin_send_reminders():
 
     log_action(
         user["id"],
-        Approval Reminders",
+        "Approval Reminders",
         "Pending approval reminders generated."
     )
 
