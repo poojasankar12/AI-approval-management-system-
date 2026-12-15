@@ -1,9 +1,8 @@
-# AI-approval-management-system-
-AI Approval Management System using Python and Flask. A smart web-based application for employee requests, role-based approval, AI-based risk analysis, notifications, and admin management.
+#AI Approval Management System – A Python Flask-based intelligent web application for employee request management, multi-level approval workflows, role-based access (Employee, Manager, Approver, HR & Admin), AI-assisted decision support, automated risk assessment, anomaly detection, compliance monitoring, real-time notifications, request tracking, and analytics dashboard.
 
 
 
-## Live Demo
 
-Visit My Website:
-https://ai-approval-management-system-aw50.onrender.com
+
+
+Live Demo: https://ai-approval-management-system-aw50.onrender.com
